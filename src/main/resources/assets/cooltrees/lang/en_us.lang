@@ -1,0 +1,10 @@
+itemGroup.cooltrees=Cool Trees
+item.cooltrees.tree_spruce.name=Spruce
+item.cooltrees.tree_christmas.name=Christmas Tree
+item.cooltrees.tree_snowy.name=Snowy Spruce
+item.cooltrees.tree_sakura.name=Sakura
+item.cooltrees.tree_autumn.name=Autumn Tree
+item.cooltrees.tree_willow.name=Willow
+item.cooltrees.tree_palm.name=Palm
+tile.cooltrees.pine.name=Tall Pine
+tile.cooltrees.fir.name=Blocky Fir

@@ -1,0 +1,10 @@
+itemGroup.cooltrees=Крутые деревья
+item.cooltrees.tree_spruce.name=Ель
+item.cooltrees.tree_christmas.name=Новогодняя ёлка
+item.cooltrees.tree_snowy.name=Снежная ель
+item.cooltrees.tree_sakura.name=Сакура
+item.cooltrees.tree_autumn.name=Осеннее дерево
+item.cooltrees.tree_willow.name=Ива
+item.cooltrees.tree_palm.name=Пальма
+tile.cooltrees.pine.name=Высокая ель
+tile.cooltrees.fir.name=Ёлка

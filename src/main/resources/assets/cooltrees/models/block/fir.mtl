@@ -1,0 +1,4 @@
+newmtl fir_leaves
+map_Kd cooltrees:blocks/fir_leaves
+newmtl bark
+map_Kd cooltrees:blocks/bark

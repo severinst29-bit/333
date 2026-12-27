@@ -1,0 +1,4 @@
+newmtl needles
+map_Kd cooltrees:blocks/needles
+newmtl bark
+map_Kd cooltrees:blocks/bark
